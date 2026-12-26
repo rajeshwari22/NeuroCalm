@@ -1,0 +1,4 @@
+# Copy to local.properties and set your local SDK paths.
+# Flutter normally generates local.properties during Flutter setup.
+sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+flutter.sdk=C:\\src\\flutter
