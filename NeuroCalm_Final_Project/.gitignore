@@ -1,0 +1,46 @@
+﻿# Local VS Code / Copilot tooling
+.github/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+*.log
+
+# Flutter / Dart generated files
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+**/coverage/
+**/build_log.txt
+**/flutter_build_log.txt
+
+# Android generated and local files
+**/.gradle/
+**/local.properties
+**/key.properties
+**/GeneratedPluginRegistrant.java
+**/.cxx/
+**/captures/
+
+# Signing files and private keys
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+
+# IDE and operating system
+**/.idea/
+**/.vscode/
+.DS_Store
+Thumbs.db
+
+# Exclude nested local GitHub tooling
+**/.github/
